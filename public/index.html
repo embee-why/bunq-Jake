@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>bunq Jake</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-bunq">bunq</span>
+      <span class="logo-name"> Jake</span>
+    </div>
+    <p class="tagline">Your smart insurance assistant</p>
+  </header>
+
+  <div class="chat-area" id="chatArea">
+    <div class="empty-state" id="emptyState">
+      <p class="prompt-headline">Tell or show me what the problem is</p>
+    </div>
+  </div>
+
+  <div class="input-bar">
+    <div class="input-row">
+      <input
+        class="text-input"
+        id="msgInput"
+        type="text"
+        placeholder="Tell me what happened"
+        autocomplete="off"
+      />
+
+      <!-- Mic -->
+      <button class="btn-icon" title="Voice input" onclick="handleMic()">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+          <line x1="12" y1="19" x2="12" y2="23"/>
+          <line x1="8" y1="23" x2="16" y2="23"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Attach -->
+    <button class="btn-icon" title="Attach file" onclick="handleAttach()">
+      <svg width="12" height="19" viewBox="0 0 12 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M11.4583 12.6042C11.4583 14.1931 10.9007 15.5451 9.78542 16.6604C8.67014 17.7757 7.31806 18.3333 5.72917 18.3333C4.14028 18.3333 2.78819 17.7757 1.67292 16.6604C0.557639 15.5451 0 14.1931 0 12.6042V4.125C0 2.97917 0.401042 2.00521 1.20312 1.20313C2.00521 0.401042 2.97917 0 4.125 0C5.27083 0 6.24479 0.401042 7.04687 1.20313C7.84896 2.00521 8.25 2.97917 8.25 4.125V12.1458C8.25 12.8486 8.00556 13.4444 7.51667 13.9333C7.02778 14.4222 6.43194 14.6667 5.72917 14.6667C5.02639 14.6667 4.43056 14.4222 3.94167 13.9333C3.45278 13.4444 3.20833 12.8486 3.20833 12.1458V3.66667H5.04167V12.1458C5.04167 12.3444 5.1066 12.5087 5.23646 12.6385C5.36632 12.7684 5.53056 12.8333 5.72917 12.8333C5.92778 12.8333 6.09201 12.7684 6.22187 12.6385C6.35174 12.5087 6.41667 12.3444 6.41667 12.1458V4.125C6.40139 3.48333 6.17604 2.94097 5.74062 2.49792C5.30521 2.05486 4.76667 1.83333 4.125 1.83333C3.48333 1.83333 2.94097 2.05486 2.49792 2.49792C2.05486 2.94097 1.83333 3.48333 1.83333 4.125V12.6042C1.81806 13.6889 2.19236 14.6094 2.95625 15.3656C3.72014 16.1219 4.64444 16.5 5.72917 16.5C6.79861 16.5 7.70764 16.1219 8.45625 15.3656C9.20486 14.6094 9.59444 13.6889 9.625 12.6042V3.66667H11.4583V12.6042Z" fill="#E3E3E3"/>
+      </svg>
+    </button>
+
+    <!-- Send -->
+    <button class="btn-send" title="Send" onclick="sendMessage()">
+      <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M11.28 17.2405C11.3117 17.3194 11.3667 17.3867 11.4377 17.4334C11.5088 17.4801 11.5924 17.504 11.6774 17.5018C11.7624 17.4996 11.8446 17.4715 11.9132 17.4212C11.9817 17.3709 12.0333 17.3009 12.0608 17.2205L17.4775 1.38712C17.5042 1.31328 17.5093 1.23338 17.4922 1.15675C17.4751 1.08012 17.4365 1.00995 17.381 0.954437C17.3255 0.898923 17.2553 0.860368 17.1787 0.843282C17.1021 0.826196 17.0222 0.831285 16.9483 0.857955L1.115 6.27462C1.03458 6.3022 0.964522 6.35372 0.914227 6.42226C0.863933 6.49081 0.83581 6.5731 0.833633 6.65809C0.831456 6.74308 0.855329 6.8267 0.902049 6.89773C0.948768 6.96876 1.0161 7.0238 1.095 7.05546L7.70333 9.70546C7.91224 9.78909 8.10204 9.91417 8.26131 10.0731C8.42057 10.2321 8.54598 10.4217 8.63 10.6305L11.28 17.2405Z" stroke="white" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17.3784 0.958008L8.26172 10.0738" stroke="white" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

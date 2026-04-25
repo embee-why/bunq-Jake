@@ -1,0 +1,7 @@
+# .gitignore
+echo ".env
+__pycache__/
+*.pyc
+.venv/
+data/" >> .gitignore
+.env

@@ -1,0 +1,464 @@
+{
+  "session_id": "ses_c8c3c362875d",
+  "created_at_utc": "2026-04-25T05:54:59.207853Z",
+  "bunq_session_token": "",
+  "bunq_user_id": 0,
+  "bunq_account_id": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Einhoven Netherlands 10 am 4th of april 2026"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, noted please.\n\nJust to confirm: Eindhoven, Netherlands, 4 April 2026 at 10:00 am please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "yes"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nWas anyone injured, and was anything else damaged besides the two vehicles please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "none was injured only two vehicles damaged"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow, your vehicle's registration plate, country of registration, and make or model please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "ABC-123 , NETHERLANDS, BMW Z4"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nDo you have a trailer, and if so, its plate and country of registration please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "no I dont have a trailer"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Ok please.\n\nNow for your insurance details: your insurer name, policy number, green card number, valid dates, and agency details if any please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Aksigorta 12321  policy num is 1023, no green card number,"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nWhat are the valid from and to dates for your policy, and any agency name, address, or phone please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "2022-2026"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow, who is the policyholder for your car? Give their name, address, postal code, country, and phone please. Say 'me' if it's you please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Arhan Yılmaz"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nWhat is Arhan Yılmaz's address, postal code, country, and phone please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "atatürk mahallesi 07070 turkey 42325 phone num"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow for your driver details: your full name, date of birth, address, phone, and licence number with category and expiry please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "arhan yılmaz 1876/23/2 same adress as before same phone as before license num is ABC-1233 normal cabrio car category expirt is 2028,"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nJust to confirm the date of birth: 1876 seems unlikely, could you double-check the year please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "no That is correct"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Ok please.\n\nNow, the other vehicle's plate, country, and make or model please. Also, does it have a trailer please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "NO TRAİLER abc-567 netherlands volvo-SUV"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Whats next"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "The other party's insurance details please.\n\nTheir insurer, policy number, and valid dates please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Aksigorta 235 2022-2028 valid"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nDo you have their green card number, or any agency name, address, country, or phone please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "no"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Ok please.\n\nNow, the other vehicle's policyholder: their full name, address, postal code, country, and phone please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "aziz kaan dursn atatürk mhallesi 07070 2732732 phone num"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nWhat country is Aziz Kaan Dursun's address in please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "netherlands"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow for the other driver's details: full name, date of birth, address, phone, and licence number with category and expiry please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "azizkaan dursun"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nWhat is Aziz Kaan Dursun's date of birth, address, phone, licence number, category, and expiry please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "1987 I told about the phone already license ABC-235"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nWhat is the exact date of birth (day and month), licence category, and expiry date please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "1987/10/2 exipry 2029"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "What licence category does Aziz Kaan Dursun hold please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "normal SUV var categoru"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nAre there any witnesses? If so, their name, address, and phone please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "no"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Ok please.\n\nNow, what were YOU doing at the moment of impact please? Choose any that apply from these options:\n\nparked, pulling out of parking, entering parking, rear end, same direction lane change, overtaking, turning right, turning left, reversing, entering or exiting a roundabout, changing lanes, joining main road, priority road violation, ran red light please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "parking"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "To confirm, you were parked at the moment of impact please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "yes"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow the same question for the other driver: what were they doing at the moment of impact please? Pick any that apply from the same list please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "speeding"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Speeding is not on the circumstances list please.\n\nChoose from: pulling out of parking, entering parking, rear end, same direction lane change, overtaking, turning right, turning left, reversing, entering or exiting a roundabout, changing lanes, joining main road, priority road violation, ran red light please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "entering parking"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNow, a brief description of how the accident happened in your own words please."
+    }
+  ],
+  "report": {
+    "accident_date": "2026-04-04",
+    "accident_time": "10:00",
+    "accident_country": "Netherlands",
+    "accident_location": "Eindhoven, Netherlands",
+    "accident_gps": {
+      "lat": null,
+      "lon": null
+    },
+    "injured_persons": false,
+    "injured_description": null,
+    "material_damage_other_objects": false,
+    "witnesses": [],
+    "vehicle_a": {
+      "insured_name": "Yılmaz",
+      "insured_firstname": "Arhan",
+      "insured_address": "Atatürk Mahallesi",
+      "insured_postal_code": "07070",
+      "insured_country": "Turkey",
+      "insured_phone": "42325",
+      "motor_make_type": "BMW Z4",
+      "make": "BMW",
+      "model": "Z4",
+      "registration": "ABC-123",
+      "country": "Netherlands",
+      "trailer_registration": "",
+      "trailer_country": "",
+      "insurer_name": "Aksigorta",
+      "policy_number": "1023",
+      "green_card_number": "12321",
+      "insurance_valid_from": "2022-01-01",
+      "insurance_valid_to": "2026-12-31",
+      "agency_name": "",
+      "agency_address": "",
+      "agency_country": "",
+      "agency_phone": "",
+      "driver_name": "Yılmaz",
+      "driver_firstname": "Arhan",
+      "driver_dob": "1876-02-23",
+      "driver_address": "Atatürk Mahallesi",
+      "driver_country": "Turkey",
+      "driver_phone": "42325",
+      "driver_license_number": "ABC-1233",
+      "driver_license_category": "B",
+      "driver_license_valid_until": "2028-12-31"
+    },
+    "vehicle_b": {
+      "insured_name": "Dursun",
+      "insured_firstname": "Aziz Kaan",
+      "insured_address": "Atatürk Mahallesi",
+      "insured_postal_code": "07070",
+      "insured_country": "Netherlands",
+      "insured_phone": "2732732",
+      "motor_make_type": "Volvo SUV",
+      "make": "Volvo",
+      "model": "SUV",
+      "registration": "abc-567",
+      "country": "Netherlands",
+      "trailer_registration": "",
+      "trailer_country": "",
+      "insurer_name": "Aksigorta",
+      "policy_number": "235",
+      "green_card_number": "",
+      "insurance_valid_from": "2022-01-01",
+      "insurance_valid_to": "2028-12-31",
+      "agency_name": "",
+      "agency_address": "",
+      "agency_country": "",
+      "agency_phone": "",
+      "driver_name": "Dursun",
+      "driver_firstname": "Aziz Kaan",
+      "driver_dob": "1987-02-10",
+      "driver_address": "",
+      "driver_country": "",
+      "driver_phone": "2732732",
+      "driver_license_number": "ABC-235",
+      "driver_license_category": "B",
+      "driver_license_valid_until": "2029-12-31"
+    },
+    "circumstances": [
+      "parked"
+    ],
+    "circumstances_b": [
+      "entering_parking"
+    ],
+    "damage_vehicle_a": null,
+    "damage_vehicle_b": null,
+    "sketch_description": null,
+    "remarks": null,
+    "linked_claim_id": null,
+    "bunq_attachment_id": null
+  },
+  "missing_fields": [
+    "accident_date",
+    "accident_time",
+    "accident_location",
+    "injured_persons",
+    "vehicle_a.registration",
+    "vehicle_a.motor_make_type",
+    "vehicle_a.insurer_name",
+    "vehicle_a.policy_number",
+    "vehicle_a.insured_name",
+    "vehicle_a.driver_name",
+    "vehicle_a.driver_firstname",
+    "vehicle_a.driver_license_number",
+    "vehicle_b.registration",
+    "vehicle_b.insurer_name",
+    "vehicle_b.insured_name",
+    "vehicle_b.driver_name",
+    "circumstances",
+    "circumstances_b"
+  ],
+  "skipped_sections": [
+    "people_status"
+  ],
+  "completed": true,
+  "linked_claim_id": null
+}

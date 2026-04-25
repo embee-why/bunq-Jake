@@ -1,0 +1,420 @@
+{
+  "session_id": "ses_3f9dbe0b71ed",
+  "created_at_utc": "2026-04-25T06:29:18.833249Z",
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "2020604 204 3 pm Netherlands Basisweg Amsterdam"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "When and where did the accident happen please?\n\nDate, time, country, and location please.\n\nI caught: 26 April 2020, 3 PM, Netherlands, Basisweg Amsterdam. Does that look right please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Yes."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Was anyone injured in the accident please?\n\nAnd was anything else damaged besides the two vehicles please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "No one was injured, and only the two vehicles were damaged."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Noted please.\n\nNo injuries and no other material damage, understood please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "yes."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Your vehicle's registration plate, country of registration, and make or model please.\n\nDo you also have a trailer to include please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "P-123-BE, netherlands, 2012 citroen c5 station wagon."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nAny trailer to add, or shall we move on please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "No."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Your insurance details please.\n\nInsurer name, policy number, green card number, valid dates, and agency details if any please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Allianz, NUMNL4000035968, NL123ABC987654. 01.01.2020 till 01.01.2030."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Any agency details to add, such as name, address, or phone please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Allianz Amsterdam, no address or phone."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Now for the policyholder of your vehicle please.\n\nName, address, postal code, country, and phone please. Say 'me' if it's you please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Me. Mete Baran Yilmaz, Isarweg 2, 1043 AK Amsterdam, Netherlands, +4917631286344."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nAre you also the driver of the vehicle, or was someone else driving please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "I was the driver."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Your date of birth, licence number, category, and expiry date please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "26.10.2004, 10085528436, B, 01.01.2030."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nAll driver details are now complete please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Where is my PDF?"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "That's for the system to generate once the full form is complete please.\n\nLet's continue with the other vehicle's details please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Ok, ask me."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "The other vehicle's plate, country of registration, and make or model please.\n\nDo they also have a trailer please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "A-152-GH, Netherlands, 2004 Volkswagen Polo."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Any trailer to add for the other vehicle, or shall we move on please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "No trailer."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "The other party's insurance details please.\n\nInsurer, policy number, green card number, valid dates, and any agency details please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Allianz, NUMNL4000059542, NL168BCE5546278, 01.01.2020 till 01.01.2030, Allianz Amsterdam, no phone or address."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nNow the other vehicle's policyholder details, name, address, and contact info please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "The driver is the policyholder: Aziz Dursun, Isarweg 2, 1043 AK Amsterdam, Netherlands, +907853687645."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Got it please.\n\nIs Aziz Dursun also the driver of the other vehicle please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Yes."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Aziz Dursun's licence details please.\n\nDate of birth, licence number, category, and expiry date please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "12.10.2000, 225318531, B, 01.01.2030."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Now, what were YOU doing at the moment of impact please?\n\nFor example, parked, reversing, changing lanes, turning, rear-end, overtaking, ran red light, and so on please."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "I was driving on my lane."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Were you going straight in your lane, or is there a closer match from these please: same direction lane change, joining main road, or priority road violation please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Straight in my lane."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "The closest option would be \"same direction\" with no lane change please.\n\nDid the other vehicle hit you from behind, change into your lane, or something else please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Change into my lane, hit me from the back"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "So for your circumstances: the other vehicle changed into your lane and hit you from behind please.\n\nI'll mark \"same_direction_lane_change\" and \"rear_end\" for your side please. Does that sound right please?"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Yes."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "Now, what was the other driver doing at the moment of impact please?\n\nFor example, changing lanes, overtaking, rear-end, and so on please."
+    }
+  ],
+  "report": {
+    "accident_date": "2020-06-04",
+    "accident_time": "15:00",
+    "accident_country": "Netherlands",
+    "accident_location": "Basisweg, Amsterdam",
+    "accident_gps": {
+      "lat": null,
+      "lon": null
+    },
+    "injured_persons": false,
+    "injured_description": null,
+    "material_damage_other_objects": false,
+    "witnesses": [],
+    "vehicle_a": {
+      "insured_name": "Yilmaz",
+      "insured_firstname": "Mete Baran",
+      "insured_address": "Isarweg 2",
+      "insured_postal_code": "1043 AK",
+      "insured_country": "Netherlands",
+      "insured_phone": "+4917631286344",
+      "motor_make_type": "2012 Citroën C5 Station Wagon",
+      "make": "Citroën",
+      "model": "C5 Station Wagon",
+      "registration": "P-123-BE",
+      "country": "Netherlands",
+      "trailer_registration": "",
+      "trailer_country": "",
+      "insurer_name": "Allianz",
+      "policy_number": "NUMNL4000035968",
+      "green_card_number": "NL123ABC987654",
+      "insurance_valid_from": "2020-01-01",
+      "insurance_valid_to": "2030-01-01",
+      "agency_name": "Allianz Amsterdam",
+      "agency_address": "",
+      "agency_country": "",
+      "agency_phone": "",
+      "driver_name": "Yilmaz",
+      "driver_firstname": "Mete Baran",
+      "driver_dob": "2004-10-26",
+      "driver_address": "Isarweg 2",
+      "driver_country": "Netherlands",
+      "driver_phone": "+4917631286344",
+      "driver_license_number": "10085528436",
+      "driver_license_category": "B",
+      "driver_license_valid_until": "2030-01-01"
+    },
+    "vehicle_b": {
+      "insured_name": "Dursun",
+      "insured_firstname": "Aziz",
+      "insured_address": "Isarweg 2",
+      "insured_postal_code": "1043 AK",
+      "insured_country": "Netherlands",
+      "insured_phone": "+907853687645",
+      "motor_make_type": "2004 Volkswagen Polo",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "registration": "A-152-GH",
+      "country": "Netherlands",
+      "trailer_registration": "",
+      "trailer_country": "",
+      "insurer_name": "Allianz",
+      "policy_number": "NUMNL4000059542",
+      "green_card_number": "NL168BCE5546278",
+      "insurance_valid_from": "2020-01-01",
+      "insurance_valid_to": "2030-01-01",
+      "agency_name": "Allianz Amsterdam",
+      "agency_address": "",
+      "agency_country": "",
+      "agency_phone": "",
+      "driver_name": "Dursun",
+      "driver_firstname": "Aziz",
+      "driver_dob": "2000-10-12",
+      "driver_address": "Isarweg 2",
+      "driver_country": "Netherlands",
+      "driver_phone": "+907853687645",
+      "driver_license_number": "225318531",
+      "driver_license_category": "B",
+      "driver_license_valid_until": "2030-01-01"
+    },
+    "circumstances": [
+      "rear_end"
+    ],
+    "circumstances_b": [
+      "changing_lanes"
+    ],
+    "damage_vehicle_a": null,
+    "damage_vehicle_b": null,
+    "sketch_description": null,
+    "remarks": null,
+    "linked_claim_id": null,
+    "s3_attachment_key": null
+  },
+  "missing_fields": [
+    "accident_date",
+    "accident_time",
+    "accident_location",
+    "injured_persons",
+    "vehicle_a.registration",
+    "vehicle_a.motor_make_type",
+    "vehicle_a.insurer_name",
+    "vehicle_a.policy_number",
+    "vehicle_a.insured_name",
+    "vehicle_a.driver_name",
+    "vehicle_a.driver_firstname",
+    "vehicle_a.driver_license_number",
+    "vehicle_b.registration",
+    "vehicle_b.insurer_name",
+    "vehicle_b.insured_name",
+    "vehicle_b.driver_name",
+    "circumstances",
+    "circumstances_b"
+  ],
+  "skipped_sections": [],
+  "completed": false,
+  "linked_claim_id": null
+}
